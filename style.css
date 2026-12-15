@@ -58,3 +58,5 @@ footer{background:var(--ink);color:#c3d1ca;padding:48px var(--x-pad) 34px;displa
 .prices button{position:absolute;right:16px;bottom:16px;min-height:44px;padding:0 18px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-weight:600}.prices button:hover{background:var(--pcb)}
 @media(max-width:1180px){.prices ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:780px){html{scroll-padding-top:104px}.prices ul{grid-template-columns:minmax(0,1fr);gap:10px}.prices a{--mm:.76px;min-height:150px;padding:13px 16px;gap:18px}.prices .txt b{font-size:23px}.prices .txt strong{font-size:30px;margin-top:8px}}
+.hero p.local,.local{display:flex;align-items:center;gap:14px;width:fit-content;text-align:left;font-size:17px;line-height:1.35;color:var(--ink);margin:22px 0;padding:0}.hero p.local{margin:-8px auto 34px;padding:0 20px}
+.local img{width:54px;height:36px;border-radius:4px;flex:none}.local span span{display:block}.local b{font-weight:700}footer .local{color:#c3d1ca;margin-bottom:0}footer .local b{font:700 17px/1.35 "Instrument Sans",sans-serif;color:#fff}
